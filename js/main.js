@@ -8,7 +8,6 @@ import { DateTime } from 'luxon';
 import { effect } from './effects.js';
 import zoomPlugin from 'chartjs-plugin-zoom';
 
-// eslint-disable-next-line @stylistic/newline-per-chained-call
 const timeLabel = (value) => DateTime.fromMillis(value).toFormat('ha').toLowerCase();
 
 const aqhiColor = (context) => {
